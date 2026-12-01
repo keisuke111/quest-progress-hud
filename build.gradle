@@ -49,7 +49,7 @@ neoForge {
 }
 
 dependencies {
-    compileOnly "dev.ftb.mods:ftb-quests-neoforge:2101.1.36"
+    compileOnly "dev.ftb.mods:ftb-quests-neoforge:2101.1.38"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
