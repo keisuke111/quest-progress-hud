@@ -36,10 +36,6 @@ run/
 repo/
 !**/src/**/repo/
 
-### Dependency audit reports ###
-/dependency-provenance.txt
-/dependency-graph-reports/
-
 ### Root-level game/JVM diagnostics ###
 /logs/
 /crash-reports/

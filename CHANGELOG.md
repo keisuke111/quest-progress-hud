@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Tested by the author in All the Mods 10 v8.6 (NeoForge 21.1.266 / FTB Quests 2101.1.38) with 1.0.0.
+- Build against FTB Quests 2101.1.38. The required FTB Quests (2101.1.0+) and NeoForge (21.1.251+) versions are unchanged.
+- Simplify the README, CurseForge description, contributing/security guides and issue templates. ATM10 is now listed only as a tested environment.
+- Keep release notes in this changelog only; remove `releases/`, the dependency-submission workflow and the platform dependency triage document.
+- No gameplay, settings or counting changes.
+
 ## 1.0.0 — 2026-11-06
 
 First stable release, based on v0.0.10 after continued stable use reported by the author in ATM10 v8.2.
@@ -30,5 +38,3 @@ Beta release.
 ## 0.0.9
 
 - Initial public beta: compact team quest counts, percentage and progress bar; saved visibility, corner, offsets, size and background opacity settings.
-
-See [v0.0.9 release notes](releases/v0.0.9.md) for its environment and file verification details.

@@ -4,87 +4,32 @@ body:
   - type: markdown
     attributes:
       value: |
-        English or Japanese is welcome. Please check existing issues first.
-        英語・日本語のどちらでも報告できます。既存のIssueも確認してください。
-        All issues and attachments are public. Remove passwords, tokens, server addresses and personal details from logs.
-        Issueと添付は公開されます。ログのパスワード・トークン・サーバーアドレス・個人情報は削除してください。
-  - type: input
-    id: hud_version
+        English or Japanese is welcome. Issues and attachments are public; remove private information from logs.
+        英語・日本語どちらでも構いません。Issueと添付は公開されるため、ログの個人情報は削除してください。
+  - type: textarea
+    id: versions
     attributes:
-      label: "Quest Progress HUD version / HUDのバージョン"
-      description: "Use the version from the jar filename or Mods screen. Unknown is okay. / jar名やMods画面で確認。不明でも構いません。"
-      placeholder: "1.0.0"
-    validations:
-      required: true
-  - type: input
-    id: minecraft_version
-    attributes:
-      label: "Minecraft version / Minecraftのバージョン"
-      description: "Exact version, if known. / 分かる範囲で正確なバージョン。"
-      placeholder: "1.21.1"
-    validations:
-      required: true
-  - type: input
-    id: loader_version
-    attributes:
-      label: "Mod loader and version / ローダーとバージョン"
-      description: "For example NeoForge 21.1.251. Write unknown if unavailable. / 例：NeoForge 21.1.251。不明なら不明と記載。"
-      placeholder: "NeoForge 21.1.251"
-    validations:
-      required: true
-  - type: input
-    id: ftb_version
-    attributes:
-      label: "FTB Quests version / FTB Questsのバージョン"
-      description: "From the Mods screen or jar filename; unknown is okay. / Mods画面やjar名で確認。不明でも構いません。"
-      placeholder: "2101.1.36"
-    validations:
-      required: true
-  - type: input
-    id: modpack
-    attributes:
-      label: "Modpack and version / MODパックとバージョン"
-      description: "For a custom setup, write custom. / 自作環境ならcustomと記載。"
-      placeholder: "All the Mods 10 v8.2"
-    validations:
-      required: true
-  - type: dropdown
-    id: environment
-    attributes:
-      label: "Play environment / プレイ環境"
-      options:
-        - "Singleplayer / シングルプレイ"
-        - "Multiplayer server / マルチプレイサーバー"
-        - "LAN world / LAN公開ワールド"
-        - "Other or unknown / その他・不明"
+      label: "Versions / バージョン"
+      description: "Unknown values are okay. / 不明な項目は不明で構いません。"
+      value: |
+        - Quest Progress HUD:
+        - Minecraft / NeoForge:
+        - FTB Quests:
+        - Modpack:
+        - Singleplayer or server / シングル・サーバー:
     validations:
       required: true
   - type: textarea
-    id: steps
+    id: problem
     attributes:
-      label: "Steps to reproduce / 再現手順"
-      description: "Describe what you did, and whether it happens every time. / 行った操作と、毎回発生するかを記載。"
-      placeholder: "1. Enter a world / ワールドに入る\n2. ..."
-    validations:
-      required: true
-  - type: textarea
-    id: expected
-    attributes:
-      label: "Expected behavior / 期待した動作"
-      description: "What should have happened? / どう動くはずでしたか？"
-    validations:
-      required: true
-  - type: textarea
-    id: actual
-    attributes:
-      label: "Actual behavior / 実際の動作"
-      description: "What happened instead? / 実際にはどうなりましたか？"
+      label: "What happened? / 何が起きましたか？"
+      description: "What you did, what you expected, and what happened instead. / 行った操作、期待した動作、実際の動作。"
     validations:
       required: true
   - type: textarea
     id: attachments
     attributes:
-      label: "Screenshots, logs and settings / スクショ・ログ・設定"
-      description: "Optional: attach a screenshot or relevant latest.log/crash-report excerpt. For layout issues, include GUI scale, window size and HUD settings. Remove private information. / 任意：スクショや関連ログ。表示の問題はGUI倍率・画面サイズ・HUD設定も。個人情報は削除してください。"
+      label: "Screenshots or logs / スクショ・ログ"
+      description: "Optional: a screenshot or the relevant part of latest.log / crash report. / 任意：スクショやlatest.log・クラッシュレポートの該当部分。"
     validations:
       required: false
